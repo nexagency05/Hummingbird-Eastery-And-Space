@@ -1,0 +1,278 @@
+{
+  "bySlug": {
+    "interior-corner-stories": {
+      "src": "/images/interior-corner-stories.jpg",
+      "width": 1080,
+      "height": 1433,
+      "alt": "Sudut tempat duduk yang hangat dengan lampu gantung anyaman dan cahaya alami yang lembut di Hummingbird Eatery & Space",
+      "category": "interior"
+    },
+    "space-event-1": {
+      "src": "/images/space-event-1.webp",
+      "width": 1017,
+      "height": 1271,
+      "alt": "Ruang acara privat yang ditata untuk perayaan atau pertemuan di Hummingbird Eatery & Space (1)",
+      "category": "spaces"
+    },
+    "space-event-2": {
+      "src": "/images/space-event-2.webp",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Ruang acara privat yang ditata untuk perayaan atau pertemuan di Hummingbird Eatery & Space (2)",
+      "category": "spaces"
+    },
+    "space-event-3": {
+      "src": "/images/space-event-3.webp",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Ruang acara privat yang ditata untuk perayaan atau pertemuan di Hummingbird Eatery & Space (3)",
+      "category": "spaces"
+    },
+    "space-event-4": {
+      "src": "/images/space-event-4.webp",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Ruang acara privat yang ditata untuk perayaan atau pertemuan di Hummingbird Eatery & Space (4)",
+      "category": "spaces"
+    },
+    "space-event-5": {
+      "src": "/images/space-event-5.webp",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Ruang acara privat yang ditata untuk perayaan atau pertemuan di Hummingbird Eatery & Space (5)",
+      "category": "spaces"
+    },
+    "interior-evening-dining-1": {
+      "src": "/images/interior-evening-dining-1.jpg",
+      "width": 1080,
+      "height": 608,
+      "alt": "Suasana makan malam yang elegan dengan pencahayaan hangat di Hummingbird Eatery & Space (1)",
+      "category": "interior"
+    },
+    "interior-evening-dining-2": {
+      "src": "/images/interior-evening-dining-2.jpg",
+      "width": 1080,
+      "height": 608,
+      "alt": "Suasana makan malam yang elegan dengan pencahayaan hangat di Hummingbird Eatery & Space (2)",
+      "category": "interior"
+    },
+    "interior-lounge-1": {
+      "src": "/images/interior-lounge-1.jpg",
+      "width": 1080,
+      "height": 1440,
+      "alt": "Area lounge yang luas dan nyaman untuk bersantai dan bersantap tanpa terburu-buru di Hummingbird Eatery & Space (1)",
+      "category": "interior"
+    },
+    "interior-lounge-2": {
+      "src": "/images/interior-lounge-2.jpg",
+      "width": 1080,
+      "height": 1440,
+      "alt": "Area lounge yang luas dan nyaman untuk bersantai dan bersantap tanpa terburu-buru di Hummingbird Eatery & Space (2)",
+      "category": "interior"
+    },
+    "food-salmon": {
+      "src": "/images/food-salmon.jpg",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Hidangan utama salmon andalan yang baru disajikan di Hummingbird Eatery & Space",
+      "category": "food"
+    },
+    "food-sharing-hamper-1": {
+      "src": "/images/food-sharing-hamper-1.webp",
+      "width": 1080,
+      "height": 1440,
+      "alt": "Hamper berbagi spesial khas rumah untuk perayaan di Hummingbird Eatery & Space (1)",
+      "category": "food"
+    },
+    "food-sharing-hamper-2": {
+      "src": "/images/food-sharing-hamper-2.webp",
+      "width": 1080,
+      "height": 1440,
+      "alt": "Hamper berbagi spesial khas rumah untuk perayaan di Hummingbird Eatery & Space (2)",
+      "category": "food"
+    },
+    "food-sharing-hamper-3": {
+      "src": "/images/food-sharing-hamper-3.webp",
+      "width": 1080,
+      "height": 1440,
+      "alt": "Hamper berbagi spesial khas rumah untuk perayaan di Hummingbird Eatery & Space (3)",
+      "category": "food"
+    },
+    "food-signature-plate": {
+      "src": "/images/food-signature-plate.jpg",
+      "width": 1080,
+      "height": 1433,
+      "alt": "Hidangan utama andalan yang disajikan dengan cantik di Hummingbird Eatery & Space",
+      "category": "food"
+    },
+    "interior-daylight-dining": {
+      "src": "/images/interior-daylight-dining.jpg",
+      "width": 1080,
+      "height": 1440,
+      "alt": "Ruang makan siang yang cerah dipenuhi cahaya alami di Hummingbird Eatery & Space",
+      "category": "interior"
+    },
+    "space-meeting": {
+      "src": "/images/space-meeting.jpg",
+      "width": 1080,
+      "height": 1440,
+      "alt": "Ruang rapat privat dengan fasilitas lengkap di Hummingbird Eatery & Space",
+      "category": "spaces"
+    },
+    "interior-dining-hall": {
+      "src": "/images/interior-dining-hall.jpg",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Aula makan luas dengan meja besar untuk rombongan di Hummingbird Eatery & Space",
+      "category": "interior"
+    },
+    "interior-semi-private-1": {
+      "src": "/images/interior-semi-private-1.jpg",
+      "width": 1080,
+      "height": 1440,
+      "alt": "Sudut makan semi-privat yang nyaman untuk kelompok kecil di Hummingbird Eatery & Space (1)",
+      "category": "interior"
+    },
+    "interior-semi-private-2": {
+      "src": "/images/interior-semi-private-2.jpg",
+      "width": 1080,
+      "height": 1440,
+      "alt": "Sudut makan semi-privat yang nyaman untuk kelompok kecil di Hummingbird Eatery & Space (2)",
+      "category": "interior"
+    },
+    "food-celebration-dessert": {
+      "src": "/images/food-celebration-dessert.jpg",
+      "width": 1080,
+      "height": 1440,
+      "alt": "Dessert perayaan yang disajikan untuk momen istimewa di Hummingbird Eatery & Space",
+      "category": "food"
+    },
+    "food-signature-drinks": {
+      "src": "/images/food-signature-drinks.jpg",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Minuman signature segar dan racikan sehat di Hummingbird Eatery & Space",
+      "category": "food"
+    },
+    "space-vip-1": {
+      "src": "/images/space-vip-1.jpg",
+      "width": 1080,
+      "height": 605,
+      "alt": "Ruang VIP privat untuk ulang tahun dan acara korporat di Hummingbird Eatery & Space (1)",
+      "category": "spaces"
+    },
+    "space-vip-2": {
+      "src": "/images/space-vip-2.jpg",
+      "width": 1080,
+      "height": 605,
+      "alt": "Ruang VIP privat untuk ulang tahun dan acara korporat di Hummingbird Eatery & Space (2)",
+      "category": "spaces"
+    },
+    "space-vip-3": {
+      "src": "/images/space-vip-3.jpg",
+      "width": 1080,
+      "height": 605,
+      "alt": "Ruang VIP privat untuk ulang tahun dan acara korporat di Hummingbird Eatery & Space (3)",
+      "category": "spaces"
+    },
+    "space-vip-4": {
+      "src": "/images/space-vip-4.jpg",
+      "width": 1080,
+      "height": 605,
+      "alt": "Ruang VIP privat untuk ulang tahun dan acara korporat di Hummingbird Eatery & Space (4)",
+      "category": "spaces"
+    },
+    "space-vip-5": {
+      "src": "/images/space-vip-5.jpg",
+      "width": 1080,
+      "height": 605,
+      "alt": "Ruang VIP privat untuk ulang tahun dan acara korporat di Hummingbird Eatery & Space (5)",
+      "category": "spaces"
+    },
+    "exterior-garden-patio-1": {
+      "src": "/images/exterior-garden-patio-1.webp",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Teras taman terbuka yang dikelilingi tanaman tropis di Hummingbird Eatery & Space (1)",
+      "category": "exterior"
+    },
+    "exterior-garden-patio-2": {
+      "src": "/images/exterior-garden-patio-2.webp",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Teras taman terbuka yang dikelilingi tanaman tropis di Hummingbird Eatery & Space (2)",
+      "category": "exterior"
+    },
+    "food-philly-sandwich": {
+      "src": "/images/food-philly-sandwich.webp",
+      "width": 1080,
+      "height": 1441,
+      "alt": "Phillycheese steak sandwich dengan irisan tipis sirloin di Hummingbird Eatery & Space",
+      "category": "food"
+    },
+    "interior-magic-ambience": {
+      "src": "/images/interior-magic-ambience.jpg",
+      "width": 1080,
+      "height": 607,
+      "alt": "Suasana malam yang magis di seluruh ruang makan di Hummingbird Eatery & Space",
+      "category": "interior"
+    },
+    "family-communal-table": {
+      "src": "/images/family-communal-table.jpg",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Keluarga berkumpul di meja kayu komunal yang panjang di Hummingbird Eatery & Space",
+      "category": "family"
+    },
+    "space-topaz": {
+      "src": "/images/space-topaz.webp",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Ruang rapat minimalis Topaz yang dirancang untuk produktivitas di Hummingbird Eatery & Space",
+      "category": "spaces"
+    },
+    "food-cakes": {
+      "src": "/images/food-cakes.webp",
+      "width": 1080,
+      "height": 1440,
+      "alt": "Aneka kue andalan dan camilan manis di Hummingbird Eatery & Space",
+      "category": "food"
+    }
+  },
+  "order": [
+    "interior-corner-stories",
+    "space-event-1",
+    "space-event-2",
+    "space-event-3",
+    "space-event-4",
+    "space-event-5",
+    "interior-evening-dining-1",
+    "interior-evening-dining-2",
+    "interior-lounge-1",
+    "interior-lounge-2",
+    "food-salmon",
+    "food-sharing-hamper-1",
+    "food-sharing-hamper-2",
+    "food-sharing-hamper-3",
+    "food-signature-plate",
+    "interior-daylight-dining",
+    "space-meeting",
+    "interior-dining-hall",
+    "interior-semi-private-1",
+    "interior-semi-private-2",
+    "food-celebration-dessert",
+    "food-signature-drinks",
+    "space-vip-1",
+    "space-vip-2",
+    "space-vip-3",
+    "space-vip-4",
+    "space-vip-5",
+    "exterior-garden-patio-1",
+    "exterior-garden-patio-2",
+    "food-philly-sandwich",
+    "interior-magic-ambience",
+    "family-communal-table",
+    "space-topaz",
+    "food-cakes"
+  ]
+}
